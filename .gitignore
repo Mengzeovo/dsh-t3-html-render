@@ -1,0 +1,11 @@
+node_modules/
+lib/
+dist/
+coverage/
+.scratch/
+.env
+.env.*
+*.log
+*.tgz
+.DS_Store
+Thumbs.db
